@@ -1,0 +1,6 @@
+id;titulo;autor;anio;precio;cantidad
+1;Shatterpoint;Matthew Stover;2003;18.50;3
+2;Yoda Dark Rendezvous;Sean Stewart;2004;25.00;2
+3;Republic Commando Hard Contact;Karen Traviss;2004;12.30;0
+4;Labyrinth of Evil;James Luceno;-5;45.00;1
+5;Dark Lord The Rise of Darth Vader;James Luceno;2005;20.00;2

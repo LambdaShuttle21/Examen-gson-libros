@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "titulo": "Shatterpoint",
+    "autor": "Matthew Stover",
+    "anio": 2003,
+    "precio": 18.5,
+    "cantidad": 3,
+    "total": 55.5
+  },
+  {
+    "id": "2",
+    "titulo": "Yoda Dark Rendezvous",
+    "autor": "Sean Stewart",
+    "anio": 2004,
+    "precio": 25.0,
+    "cantidad": 2,
+    "total": 50.0
+  },
+  {
+    "id": "5",
+    "titulo": "Dark Lord The Rise of Darth Vader",
+    "autor": "James Luceno",
+    "anio": 2005,
+    "precio": 20.0,
+    "cantidad": 2,
+    "total": 40.0
+  }
+]
